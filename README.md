@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![imagehash](https://img.shields.io/badge/imagehash-4.3.2-orange.svg)](https://github.com/JohannesBuchner/imagehash)
 
-**论文图片完整性自动检测工具** — 检测图片重复、区域重叠、WB 条带拼接等学术不端问题。面向审稿人、研究者、学生的投稿前自查。
+**论文图片完整性自动检测工具** — 检测图片重复、区域重叠、WB 条带拼接等图片误用问题。
 
 > 所有图片自动转为无损 PNG 后检测，避免 JPEG 压缩污染检测信号。
 
